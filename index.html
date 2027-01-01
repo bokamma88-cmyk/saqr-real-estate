@@ -1,0 +1,169 @@
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتب صقر العقاري</title>
+<style>
+  :root {
+    --bg-primary: #0b0f19;
+    --bg-secondary: #111827;
+    --bg-card: #1f2937;
+    --accent: #d97706;
+    --accent-hover: #b45309;
+    --text-main: #f9fafb;
+    --text-muted: #9ca3af;
+    --border: #374151;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+  body { background-color: var(--bg-primary); color: var(--text-main); line-height: 1.6; }
+  a { text-decoration: none; color: inherit; }
+  
+  header { background: var(--bg-secondary); border-bottom: 1px solid var(--border); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+  .logo { font-size: 1.25rem; font-weight: bold; color: var(--accent); }
+  .nav-cta { background: var(--accent); color: white; padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.9rem; transition: background 0.2s; }
+  .nav-cta:hover { background: var(--accent-hover); }
+
+  .hero { background: linear-gradient(135deg, var(--bg-secondary), var(--bg-primary)); padding: 5rem 1rem; text-align: center; border-bottom: 1px solid var(--border); }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--text-main); }
+  .hero p { color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 2rem; }
+  .btn { display: inline-block; background: var(--accent); color: white; padding: 0.75rem 2rem; border-radius: 8px; font-weight: bold; transition: background 0.2s; }
+  .btn:hover { background: var(--accent-hover); }
+
+  .container { max-width: 1100px; margin: 0 auto; padding: 4rem 1rem; }
+  .section-title { text-align: center; font-size: 2rem; margin-bottom: 3rem; position: relative; }
+  .section-title::after { content: ''; display: block; width: 50px; height: 3px; background: var(--accent); margin: 0.5rem auto 0; border-radius: 2px; }
+
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+  .card { background: var(--bg-card); border: 1px solid var(--border); padding: 2rem 1.5rem; border-radius: 12px; text-align: center; transition: transform 0.2s, border-color 0.2s; }
+  .card:hover { transform: translateY(-5px); border-color: var(--accent); }
+  .card h3 { margin-bottom: 0.75rem; font-size: 1.2rem; }
+  .card p { color: var(--text-muted); font-size: 0.9rem; }
+
+  .why-us { background: var(--bg-secondary); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  
+  .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+  .testimonial-card { background: var(--bg-card); border: 1px solid var(--border); padding: 2rem; border-radius: 12px; position: relative; }
+  .testimonial-card p { font-style: italic; color: var(--text-muted); margin-bottom: 1rem; }
+  .testimonial-card h4 { color: var(--accent); font-size: 1rem; }
+
+  .contact { text-align: center; background: linear-gradient(135deg, var(--bg-secondary), var(--bg-card)); border: 1px solid var(--border); border-radius: 16px; padding: 3rem 1rem; margin-top: 2rem; }
+  .contact p { color: var(--text-muted); margin-bottom: 1.5rem; }
+
+  footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem; background: var(--bg-secondary); }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">مكتب صقر العقاري</div>
+    <a href="https://wa.me/201017079369" class="nav-cta" target="_blank">تواصل واتساب</a>
+  </header>
+
+  <section class="hero">
+    <h1>بوابتك الأولى لأفضل العقارات</h1>
+    <p>نساعدك في إيجاد منزل أحلامك، استثمارك القادم، أو بيع عقارك بأفضل الأسعار وبأسرع وقت.</p>
+    <a href="https://wa.me/201017079369" class="btn" target="_blank">احصل على استشارة عقارية</a>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">خدماتنا</h2>
+    <div class="grid-4">
+      <div class="card">
+        <h3>بيع العقارات</h3>
+        <p>نسوق عقارك باحترافية ونصل لأكبر شريحة من المشترين الجادين.</p>
+      </div>
+      <div class="card">
+        <h3>شراء العقارات</h3>
+        <p>نبحث معك عن العقار المناسب لميزانيتك واحتياجاتك بدقة.</p>
+      </div>
+      <div class="card">
+        <h3>الإدارة العقارية</h3>
+        <p>ندير عقاراتكم المستأجرة ونتابع التحصيلات بكل أمانة واحتراف.</p>
+      </div>
+      <div class="card">
+        <h3>الاستشارات العقارية</h3>
+        <p>نقدم لك الرأي السديد ودراسات الجدوى لأفضل الفرص الاستثمارية.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-us">
+    <div class="container">
+      <h2 class="section-title">ليه إحنا؟</h2>
+      <div class="grid-4">
+        <div class="card">
+          <h3>خبرة طويلة</h3>
+          <p>سنوات طويلة من العمل في السوق العقاري وثقة عملائنا.</p>
+        </div>
+        <div class="card">
+          <h3>معاينة دقيقة</h3>
+          <p>نتأكد من كافة الأوراق القانونية وسلامة العقار تماماً.</p>
+        </div>
+        <div class="card">
+          <h3>شفافية كاملة</h3>
+          <p>وضوح تام في كافة الأسعار والعمولات والتعاقدات.</p>
+        </div>
+        <div class="card">
+          <h3>سرعة التنفيذ</h3>
+          <p>ننجز صفقاتك في أسرع وقت ممكن وبأقل مجهود منك.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">آراء عملائنا</h2>
+    <div class="testimonials">
+      <div class="testimonial-card">
+        <p>"تعاملت مع مكتب صقر في شراء شقة العمر، صراحة قمة في الأمانة والاحترافية وسهلوا عليا كل الإجراءات القانونية."</p>
+        <h4>- أحمد محمود</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"أفضل مكتب عقاري بعت معاه أرض في وقت قياسي وبأعلى سعر في السوق. شكراً لفريق العمل المحترم."</p>
+        <h4>- محمد إبراهيم</h4>
+      </div>
+    </div>
+
+    <div class="contact">
+      <h2>جاهز تبدأ خطوتك العقارية القادمة؟</h2>
+      <p>تواصل معنا الآن عبر الواتساب وسيقوم فريقنا بالرد عليك فوراً.</p>
+      <a href="https://wa.me/201017079369" class="btn" target="_blank">تواصل عبر واتساب</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>جميع الحقوق محفوظة © مكتب صقر العقاري</p>
+  </footer>
+
+
+<section id="contact" style="max-width:900px;margin:28px auto;padding:0 16px">
+  <div style="background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 6px 24px #0000000f">
+    <h2 style="margin:0 0 6px;font-size:20px">اطلب أو احجز</h2>
+    <p style="margin:0 0 14px;color:#6b7280;font-size:14px">اكتب بياناتك وأحنا نتواصل معاك في أقرب وقت.</p>
+    <form id="siteForm" style="display:grid;gap:10px">
+      <input name="name" required placeholder="الاسم" style="padding:12px;border:1px solid #d1d5db;border-radius:10px;font:inherit">
+      <input name="contact" required placeholder="تليفون أو إيميل" style="padding:12px;border:1px solid #d1d5db;border-radius:10px;font:inherit">
+      <textarea name="message" rows="3" placeholder="تفاصيل الطلب (نوع الوحدة، الميزانية، الميعاد…)" style="padding:12px;border:1px solid #d1d5db;border-radius:10px;font:inherit"></textarea>
+      <button type="submit" style="padding:14px;border:0;border-radius:12px;background:#111827;color:#fff;font-weight:800;font:inherit">إرسال الطلب</button>
+      <div id="formMsg" style="font-size:14px;color:#16a34a"></div>
+    </form>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('siteForm'), m=document.getElementById('formMsg');
+  f.addEventListener('submit', async function(e){
+    e.preventDefault();
+    var data={name:f.name.value, contact:f.contact.value, message:f.message.value};
+    m.style.color='#6b7280'; m.textContent='بنرسل…';
+    try{
+      var r=await fetch('/api/3f8016a54d/submit',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data)});
+      var d=await r.json();
+      if(d.ok){ m.style.color='#16a34a'; m.textContent='تم استلام طلبك ✅ هنكلمك قريب.'; f.reset(); }
+      else { m.style.color='#dc2626'; m.textContent=d.error||'حصلت مشكلة، جرب تاني.'; }
+    }catch(_){ m.style.color='#dc2626'; m.textContent='مشكلة في الاتصال، جرب تاني.'; }
+  });
+})();
+</script>
+</body>
+</html>
